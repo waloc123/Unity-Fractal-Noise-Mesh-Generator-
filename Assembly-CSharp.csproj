@@ -62,26 +62,35 @@
   <ItemGroup>
     <Compile Include="Assets\Script\TerrainGenrator2D.cs" />
     <Compile Include="Assets\Script\simple3DMeshes\AllTheSharedVertTetrahedron.cs" />
+    <Compile Include="Assets\Script\QuadTree\QuadTreeNode.cs" />
     <Compile Include="Assets\Script\AbstractLandscapeMeshGenerator.cs" />
     <Compile Include="Assets\Script\AbstractMeshGenerator.cs" />
     <Compile Include="Assets\Script\NoiseGenerator.cs" />
     <Compile Include="Assets\Script\LandScapeGenerator3D.cs" />
+    <Compile Include="Assets\Script\TerrainData\AbstractTerrainData.cs" />
+    <Compile Include="Assets\Script\TerrainData\GeoTerrainEvaluator.cs" />
     <Compile Include="Assets\Script\simple3DMeshes\AllTheUniqueVertTetrahedron.cs" />
+    <Compile Include="Assets\Script\QuadTree\QuadTreeChunkManager.cs" />
     <Compile Include="Assets\Script\FlatMeshs\MyTriangle.cs" />
     <Compile Include="Assets\Script\ProcedureInfiniteGenerator.cs" />
     <Compile Include="Assets\Script\FallOffType.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Script\MeshNormalsDisplayer.cs" />
     <Compile Include="Assets\Script\simple3DMeshes\AllTheSharedCube.cs" />
+    <Compile Include="Assets\Script\TerrainData\GeographyTerrainData.cs" />
+    <Compile Include="Assets\Script\TerrainData\EcologyTerrainData.cs" />
     <Compile Include="Assets\Script\FlatMeshs\AllThePolygons.cs" />
+    <Compile Include="Assets\Script\QuadTree\QuadMeshChunkNode.cs" />
     <Compile Include="Assets\Script\FlatMeshs\AllTheQuads.cs" />
     <Compile Include="Assets\Script\FlatMeshs\UniqueVertQuads.cs" />
     <Compile Include="Assets\Script\ProcGenChunk.cs" />
+    <Compile Include="Assets\Script\QuadTree\TerrainMeshChunk.cs" />
     <Compile Include="Assets\Script\FlatMeshs\MeshTest.cs" />
     <Compile Include="Assets\Script\simple3DMeshes\AllTheCubes.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Shader\VertexColor.shader" />
+    <None Include="Assets\Shader\TerrainDebugShader.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

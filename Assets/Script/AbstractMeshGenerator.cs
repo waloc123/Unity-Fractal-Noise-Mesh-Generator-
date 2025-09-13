@@ -9,7 +9,7 @@ public abstract class AbstractMeshGenerator : MonoBehaviour
 
     [SerializeField] protected Material material;
 
-    protected List<Vector3> vertices;
+    public List<Vector3> vertices;
     protected List<int> triangles;
 
     protected List<Vector3> normals;
@@ -25,8 +25,16 @@ public abstract class AbstractMeshGenerator : MonoBehaviour
     protected MeshRenderer meshRenderer;
     protected MeshCollider meshCollider;
 
+    public Bounds bounds;
+
     protected void Start()
     {
+       
+    }
+
+    public void SetUp()
+    {
+        //Debug.Log("MeshGenerator");
         meshFilter = GetComponent<MeshFilter>();
         //meshFilter
         meshRenderer = GetComponent<MeshRenderer>();
@@ -37,6 +45,13 @@ public abstract class AbstractMeshGenerator : MonoBehaviour
         InitMesh();
 
         CreateMesh();
+
+        bounds = meshCollider.bounds;
+    }
+
+    public void Update()
+    {
+        //SetUp();
     }
 
     protected abstract void SetMeshNums();
